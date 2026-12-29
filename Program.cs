@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace _11.hafta_1.proje
+namespace _9.hafta_5.proje
 {
     internal static class Program
     {
@@ -16,7 +16,7 @@ namespace _11.hafta_1.proje
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form4());
+            Application.Run(new Form1());
         }
     }
 }
